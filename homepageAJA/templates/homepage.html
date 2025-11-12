@@ -1,0 +1,60 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Homepage — User Registration</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f9fc;
+      text-align: center;
+      padding: 50px;
+      margin: 0;
+      color: #333;
+    }
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+      color: #2b6cb0;
+    }
+    p {
+      font-size: 1.2em;
+      line-height: 1.6;
+      margin-bottom: 40px;
+    }
+    .nav-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      padding: 12px 20px;
+      background: #2b6cb0;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1em;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #1e4a7a;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome to Our Site</h1>
+    <p>This is a user registration demo site where you can explore various features and learn more about our services.</p>
+    <div class="nav-buttons">
+      <a href="{% url 'salesapp:login' %}" class="btn">Login</a>
+      <a href="{% url 'salesapp:aboutus' %}" class="btn">About Us</a>
+      <a href="{% url 'salesapp:contact' %}" class="btn">Contact Us</a>
+    </div>
+  </div>
+</body>
+</html>
